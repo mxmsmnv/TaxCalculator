@@ -16,7 +16,7 @@ A flexible US sales tax calculator for ProcessWire CMS that uses the zip.tax API
 ## Requirements
 
 - ProcessWire 3.x
-- PHP 7.4 or higher
+- PHP 8.3 or higher
 - cURL extension enabled
 - JSON extension enabled
 - Write access to cache directory
